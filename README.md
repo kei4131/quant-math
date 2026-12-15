@@ -1,3 +1,5 @@
+[进入 EXT-03-A1 研究、代码与结果](a1/README.md) · 下文保留 A0 版本说明。
+
 # quant-math · EXT-03-A0
 
 研究现货区域与价格路径。先读 [定义](docs/method.md)，再看 [区域统计](results/zones.csv)、[方向概率](results/prediction.csv) 和 [首次到达](results/first.csv)。模型参数在 results/logit.json。均为历史探索。
